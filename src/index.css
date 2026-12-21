@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-emerald-brand: #336C7B;
+  --color-emerald-dark: #182C36;
+  --color-gold: #C1965A;
+  --color-gold-light: #E8D3A8;
+  --color-cream: #FAF7F1;
+  --color-sand: #8E6E53;
+  --color-text: #182C36;
+  --color-muted: #3F5561;
+
+  --font-display: "Cinzel", serif;
+  --font-body: "Manrope", sans-serif;
+}
+
+body {
+  font-family: "Manrope", sans-serif;
+  background-color: #FAF7F1;
+}
+h1, h2, h3 {
+  font-family: "Cinzel", serif;
+}

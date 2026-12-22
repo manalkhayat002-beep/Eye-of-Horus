@@ -1,5 +1,4 @@
 import { useState } from "react";
-import Logo from "./Logo";
 import GizaCard from "./GizaCard";
 
 const OPTIONS = {
@@ -11,7 +10,6 @@ const OPTIONS = {
 
 export default function Hero() {
   const [open, setOpen] = useState(null);
-  const [showPlan, setShowPlan] = useState(false);
 
   const [filters, setFilters] = useState({
     destination: "All Egypt",
@@ -61,22 +59,7 @@ export default function Hero() {
 
   return (
     <section className="relative bg-cream overflow-hidden pb-10" onClick={() => open && setOpen(null)}>
-      <header className="relative z-30 max-w-7xl mx-auto px-6 h-[76px] flex items-center justify-between" onClick={(e) => e.stopPropagation()}>
-        <Logo />
-        <nav className="hidden lg:flex gap-7 text-[15px] font-semibold text-emerald-dark">
-          <a href="#tours" className="underline underline-offset-8 decoration-gold">Destinations</a>
-          <a href="#tours">Journeys</a>
-          <a href="#about">Private Travel</a>
-          <a href="#about">About</a>
-          <a href="#journal">Journal</a>
-        </nav>
-        <div className="flex items-center gap-4">
-          <button onClick={handleSearch} className="text-xl">🔍</button>
-          <button onClick={() => setShowPlan(true)} className="bg-emerald-brand text-white px-5 py-2.5 rounded-lg font-bold text-sm hover:bg-emerald-dark transition">
-            Plan My Journey →
-          </button>
-        </div>
-      </header>
+     
 
       <div className="relative mx-4 md:mx-8 rounded-[2rem] overflow-hidden h-[620px]" onClick={(e) => e.stopPropagation()}>
         <img src="/images/people/pyramids-hero.jpg" className="absolute inset-0 w-full h-full object-cover" />
@@ -124,20 +107,7 @@ export default function Hero() {
           </button>
         </div>
       </div>
-
-      {showPlan && (
-        <div className="fixed inset-0 z-[100] bg-emerald-dark/80 backdrop-blur flex items-center justify-center p-4" onClick={() => setShowPlan(false)}>
-          <div className="bg-cream rounded-2xl p-6 w-full max-w-md" onClick={(e) => e.stopPropagation()}>
-            <h3 className="font-display text-2xl font-bold text-emerald-dark">Plan My Journey</h3>
-            <p className="text-muted text-sm mt-1">Tell us your dream, we will craft it for you.</p>
-            <input placeholder="Your name" className="w-full mt-4 p-3 rounded-lg border border-gold-light bg-white" />
-            <input placeholder="Email" className="w-full mt-3 p-3 rounded-lg border border-gold-light bg-white" />
-            <textarea placeholder="What do you want to see?" className="w-full mt-3 p-3 rounded-lg border border-gold-light bg-white h-[90px]" />
-            <button onClick={() => { setShowPlan(false); alert("Thank you! We will contact you soon."); }} className="w-full mt-4 bg-emerald-brand text-white py-3 rounded-lg font-bold hover:bg-emerald-dark">Send Request →</button>
-            <button onClick={() => setShowPlan(false)} className="w-full mt-2 text-muted text-sm">Cancel</button>
-          </div>
-        </div>
-      )}
+       
     </section>
   );
 }

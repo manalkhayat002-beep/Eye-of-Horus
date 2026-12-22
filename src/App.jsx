@@ -7,6 +7,8 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Layout from "./components/Layout";
 import TourCard from "./components/TourCard";
 import { tours } from "./data/tours";
+import HotelFloatingButton from "./components/HotelFloatingButton";
+
 
 function HomePage() {
   const [selected, setSelected] = useState(null);
@@ -189,6 +191,7 @@ export default function App() {
           />
         </Route>
       </Routes>
+      <HotelFloatingButton/>
     </BrowserRouter>
   );
 }

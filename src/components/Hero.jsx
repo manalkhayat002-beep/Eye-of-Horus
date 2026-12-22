@@ -1,6 +1,4 @@
 import { useState } from "react";
-import GizaCard from "./GizaCard";
-
 const OPTIONS = {
   destination: ["All Egypt", "Cairo & Giza", "Luxor & Aswan", "Red Sea", "Siwa Oasis"],
   style: ["Private Luxury", "Family", "Adventure", "Honeymoon", "Culture"],
@@ -90,7 +88,6 @@ export default function Hero() {
         </div>
 
         <div className="absolute bottom-6 right-6 md:right-10 z-20 hidden md:block">
-          <GizaCard />
         </div>
       </div>
 

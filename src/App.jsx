@@ -1,7 +1,5 @@
 import Hero from "./components/Hero";
-import { GiEyeOfHorus } from "react-icons/gi";
 import { useState, useEffect } from "react";
-import Footer from "./components/Footer";
 import BookingForm from "./components/BookingForm";
 import {
   BrowserRouter,
@@ -160,7 +158,7 @@ Total: $${selected.price * guests}`;
                 </div>
                 <button
                   onClick={handleBook}
-                  className="w-full bg-emerald-brand hover:bg-emerald-brand hovre:bg-sand text-cream font-bold py-3 rounded-full mt-4"
+                  className="w-full bg-emerald-brand hover:bg-sand text-cream font-bold py-3 rounded-full mt-4"
                 >
                   Confirm Booking
                 </button>
@@ -215,7 +213,7 @@ export default function App() {
         href="https://wa.me/201027120027?text=Hi!%20I%20want%20to%20book%20a%20tour"
         target="_blank"
         rel="noreferrer"
-        className="fixed bottom-5 left-5 z-50 bg-[#25D366] text-white font-bold px-4 py-3 sm:px-5 rounded-full shadow-lg flex items-center gap-2"
+        className="fixed bottom-24 left-5 z-50 bg-[#25D366] text-white font-bold px-4 py-3 sm:bottom-5 sm:px-5 rounded-full shadow-lg flex items-center gap-2"
       >
         <FaWhatsapp className="text-2xl" />
         <span className="hidden sm:inline">WhatsApp Us</span>

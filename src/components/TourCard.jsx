@@ -1,10 +1,20 @@
 import { FaMapMarkerAlt } from "react-icons/fa";
+import { useNavigate } from "react-router-dom";
 
 export default function TourCard({ tour, onBook }) {
+  const navigate = useNavigate();
+
   return (
-    <div className="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition group cursor-pointer flex flex-col h-full">
+    <div
+      onClick={() => navigate(`/tour/${tour.id}`)}
+      className="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition group cursor-pointer flex flex-col h-full active:scale-[0.99]"
+    >
       <div className="relative overflow-hidden">
-        <img src={tour.image} alt={tour.title} className="w-full h-[220px] object-cover group-hover:scale-105 transition duration-500" />
+        <img
+          src={tour.image}
+          alt={tour.title}
+          className="w-full h-[220px] object-cover group-hover:scale-105 transition duration-500"
+        />
         {tour.badge && (
           <span className="absolute top-3 left-3 bg-emerald-brand text-cream text-[11px] font-bold px-3 py-1.5 rounded-full">
             {tour.badge}
@@ -25,7 +35,10 @@ export default function TourCard({ tour, onBook }) {
 
         <div className="flex flex-wrap gap-2 mt-3">
           {tour.places?.map((place) => (
-            <span key={place.name} className="flex items-center gap-1 bg-cream text-emerald-dark text-[11px] font-bold px-2.5 py-1.5 rounded-full">
+            <span
+              key={place.name}
+              className="flex items-center gap-1 bg-cream text-emerald-dark text-[11px] font-bold px-2.5 py-1.5 rounded-full"
+            >
               <place.Icon className="text-gold text-[13px]" />
               {place.name}
             </span>
@@ -36,7 +49,19 @@ export default function TourCard({ tour, onBook }) {
           {tour.desc}
         </p>
 
-        <button onClick={() => onBook(tour)} className="w-full mt-4 bg-emerald-brand hover:bg-emerald-dark text-cream font-bold py-3 rounded-full text-[14px] transition mt-auto">
+        <p className="text-emerald-brand text-[13px] font-bold mt-3">
+          {tour.places?.some((place) => place.history)
+            ? "View History & Places →"
+            : "View Places →"}
+        </p>
+
+        <button
+          onClick={(e) => {
+            e.stopPropagation();
+            onBook(tour);
+          }}
+          className="w-full bg-emerald-brand hover:bg-sand text-cream font-bold py-3 rounded-full text-[14px] transition mt-auto"
+        >
           Book Now →
         </button>
       </div>

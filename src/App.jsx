@@ -1,14 +1,22 @@
 import Hero from "./components/Hero";
 import { GiEyeOfHorus } from "react-icons/gi";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import Footer from "./components/Footer";
 import BookingForm from "./components/BookingForm";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import {
+  BrowserRouter,
+  Routes,
+  Route,
+  useSearchParams,
+} from "react-router-dom";
 import Layout from "./components/Layout";
 import TourCard from "./components/TourCard";
 import { tours } from "./data/tours";
-import HotelFloatingButton from "./components/HotelFloatingButton";
-
+import About from "./pages/About";
+import Booking from "./pages/Booking";
+import TourDetails from "./pages/TourDetails";
+import { FaWhatsapp } from "react-icons/fa";
+import Contact from "./pages/Contact";
 
 function HomePage() {
   const [selected, setSelected] = useState(null);
@@ -17,6 +25,21 @@ function HomePage() {
   const [guests, setGuests] = useState(2);
   const [booked, setBooked] = useState(false);
   const [search, setSearch] = useState("");
+  const [phone, setPhone] = useState("");
+  const [searchParams, setSearchParams] = useSearchParams();
+
+  useEffect(() => {
+    const bookId = searchParams.get("book");
+    if (bookId) {
+      const tour = tours.find((t) => t.id === Number(bookId));
+      if (tour) {
+        setSelected(tour);
+        setSearchParams({}, { replace: true });
+      }
+    }
+  }, [searchParams, setSearchParams]);
+
+  const MY_WHATSAPP = "201027120027";
 
   const filteredTours = tours.filter((tour) =>
     (tour.title + " " + tour.desc + " " + tour.keywords)
@@ -25,11 +48,28 @@ function HomePage() {
   );
 
   const handleBook = () => {
-    if (!name || !date) {
-      alert("Please enter your name and date");
+    if (!name || !date || !phone) {
+      alert("Please enter your name, phone and date");
       return;
     }
+    const message = `Hi! New Booking Request 🏛️
+
+Tour: ${selected.title}
+Name: ${name}
+Phone: ${phone}
+Date: ${date}
+Guests: ${guests}
+Total: $${selected.price * guests}`;
+    window.open(
+      `https://wa.me/${MY_WHATSAPP}?text=${encodeURIComponent(message)}`,
+      "_blank",
+    );
     setBooked(true);
+  };
+
+  const closeForm = () => {
+    setSelected(null);
+    setBooked(false);
   };
 
   return (
@@ -56,10 +96,7 @@ function HomePage() {
       {selected && (
         <div
           className="fixed inset-0 bg-black/60 flex items-end md:items-center justify-center z-50 p-4"
-          onClick={() => {
-            setSelected(null);
-            setBooked(false);
-          }}
+          onClick={closeForm}
         >
           <div
             className="bg-white w-full max-w-[480px] rounded-2xl p-5 max-h-[90vh] overflow-y-auto"
@@ -84,6 +121,12 @@ function HomePage() {
                   onChange={(e) => setName(e.target.value)}
                   placeholder="Your name"
                   className="w-full border border-gold/40 rounded-lg px-3 py-2.5 mt-4"
+                />
+                <input
+                  value={phone}
+                  onChange={(e) => setPhone(e.target.value)}
+                  placeholder="Your phone / WhatsApp number"
+                  className="w-full border border-gold/40 rounded-lg px-3 py-2.5 mt-2"
                 />
                 <input
                   type="date"
@@ -117,12 +160,12 @@ function HomePage() {
                 </div>
                 <button
                   onClick={handleBook}
-                  className="w-full bg-emerald-brand hover:bg-emerald-dark text-cream font-bold py-3 rounded-full mt-4"
+                  className="w-full bg-emerald-brand hover:bg-emerald-brand hovre:bg-sand text-cream font-bold py-3 rounded-full mt-4"
                 >
                   Confirm Booking
                 </button>
                 <button
-                  onClick={() => setSelected(null)}
+                  onClick={closeForm}
                   className="w-full text-muted text-[14px] mt-2"
                 >
                   Close
@@ -141,10 +184,7 @@ function HomePage() {
                   {date} • {guests} guests • ${selected.price * guests}
                 </p>
                 <button
-                  onClick={() => {
-                    setSelected(null);
-                    setBooked(false);
-                  }}
+                  onClick={closeForm}
                   className="w-full bg-emerald-brand text-cream font-bold py-3 rounded-full mt-5"
                 >
                   Done
@@ -165,33 +205,21 @@ export default function App() {
       <Routes>
         <Route element={<Layout />}>
           <Route path="/" element={<HomePage />} />
-          <Route
-            path="/tours"
-            element={
-              <div className="p-20 text-center text-2xl">
-                Tours page - coming soon
-              </div>
-            }
-          />
-          <Route
-            path="/about"
-            element={
-              <div className="p-20 text-center text-2xl">
-                About Us page - coming soon
-              </div>
-            }
-          />
-          <Route
-            path="/contact"
-            element={
-              <div className="p-20 text-center text-2xl">
-                Contact page - coming soon
-              </div>
-            }
-          />
+          <Route path="/about" element={<About />} />
+          <Route path="/booking" element={<Booking />} />
+          <Route path="/tour/:id" element={<TourDetails />} />
+          <Route path="/contact" element={<Contact />} />
         </Route>
       </Routes>
-      <HotelFloatingButton/>
+      <a
+        href="https://wa.me/201027120027?text=Hi!%20I%20want%20to%20book%20a%20tour"
+        target="_blank"
+        rel="noreferrer"
+        className="fixed bottom-5 left-5 z-50 bg-[#25D366] text-white font-bold px-4 py-3 sm:px-5 rounded-full shadow-lg flex items-center gap-2"
+      >
+        <FaWhatsapp className="text-2xl" />
+        <span className="hidden sm:inline">WhatsApp Us</span>
+      </a>
     </BrowserRouter>
   );
 }

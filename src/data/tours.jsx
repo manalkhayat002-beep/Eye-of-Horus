@@ -21,9 +21,51 @@ export const tours = [
     price: 50,
     desc: "Follow the evolution of pyramids from Dahshur to Saqqara and Memphis in one day.",
     places: [
-      { name: "Dahshur", Icon: FaLandmark },
-      { name: "Memphis", Icon: FaLandmark },
-      { name: "Saqqara", Icon: FaLandmark },
+      {
+        name: "Dahshur",
+        Icon: FaLandmark,
+        image: "/images/places/dahshur.jpg",
+        text: "See the Bent Pyramid and the Red Pyramid, where the ancient Egyptians learned how to build the perfect pyramid shape.",
+        king: "King Sneferu",
+        era: "4th Dynasty · c. 2613 BC",
+        history:
+          "Sneferu, father of Khufu, wanted the first perfect pyramid. His engineers started the Bent Pyramid too steep, realized the mistake halfway, and changed the angle, which is why it bends. He tried again with the Red Pyramid and finally got it right, paving the way for the Great Pyramid of Giza.",
+        highlights: [
+          "The Bent Pyramid still keeps its original smooth limestone casing",
+          "The Red Pyramid was the first true smooth-sided pyramid in Egypt",
+          "Far quieter than Giza, you may have the pyramids almost to yourself",
+        ],
+      },
+      {
+        name: "Memphis",
+        Icon: FaLandmark,
+        image: "/images/places/memphis.jpg",
+        text: "Visit the first capital of ancient Egypt and stand beside the giant fallen statue of Ramses II.",
+        king: "Founded by King Narmer",
+        era: "c. 3100 BC",
+        history:
+          "Memphis was founded when King Narmer united Upper and Lower Egypt, making it the first capital of a united Egypt. It remained one of the most important cities in the ancient world for over 3,000 years, and its great temple of Ptah gave Egypt its name.",
+        highlights: [
+          "The giant fallen colossus of Ramses II, about 10 meters long",
+          "The Alabaster Sphinx, carved from a single block of stone",
+          "The name Egypt comes from Hikuptah, the temple of Ptah in Memphis",
+        ],
+      },
+      {
+        name: "Saqqara",
+        Icon: FaLandmark,
+        image: "/images/places/saqqqara.jpg",
+        text: "Explore the Step Pyramid of Djoser, the oldest stone pyramid in Egypt and the beginning of pyramid building.",
+        king: "King Djoser",
+        era: "3rd Dynasty · c. 2650 BC",
+        history:
+          "This is where the pyramid story begins. King Djoser's architect Imhotep, the first engineer known by name in history, stacked six stone mastabas on top of each other and created the Step Pyramid, the oldest large stone building in the world, about a century before Khufu.",
+        highlights: [
+          "The oldest stone pyramid in Egypt, built around 2650 BC",
+          "Designed by Imhotep, later worshipped as a god of wisdom",
+          "The vast necropolis holds tombs from almost every era of ancient Egypt",
+        ],
+      },
     ],
   },
   {
@@ -35,9 +77,51 @@ export const tours = [
     price: 50,
     desc: "National Museum of Egyptian Civilization, Saladin Citadel, and Khan El Khalili Bazaar.",
     places: [
-      { name: "Civilization Museum", Icon: FaUniversity },
-      { name: "Citadel", Icon: FaLandmark },
-      { name: "Khan El Khalili", Icon: FaStore },
+      {
+        name: "Civilization Museum",
+        Icon: FaUniversity,
+        image: "/images/places/civilization-museum.jpg",
+        text: "See the royal mummies and treasures from every era of Egyptian history in one modern museum.",
+        king: "National Museum of Egyptian Civilization",
+        era: "Opened in 2021",
+        history:
+          "This is the only museum that tells the whole story of Egypt in one place, from prehistoric times to today. Its most famous hall is the Royal Mummies Hall, where 22 kings and queens, including Ramses II and Hatshepsut, were moved in a golden parade through Cairo in 2021.",
+        highlights: [
+          "22 royal mummies, including Ramses II and Queen Hatshepsut",
+          "Over 50,000 artifacts covering 7,000 years of Egyptian history",
+          "Built beside Ain El Sira Lake in Fustat, the first capital of Islamic Egypt",
+        ],
+      },
+      {
+        name: "Citadel",
+        Icon: FaLandmark,
+        image: "/images/places/citadel.jpg",
+        text: "Visit Saladin Citadel and the Alabaster Mosque, with a panoramic view over all of Cairo.",
+        king: "Built by Saladin",
+        era: "1176 AD",
+        history:
+          "Saladin built this fortress in 1176 to protect Cairo from the Crusaders, and it stayed the seat of Egypt's rulers for almost 700 years. Inside stands the Mosque of Muhammad Ali, the Alabaster Mosque, built in the 1800s, whose minarets became the symbol of Cairo's skyline.",
+        highlights: [
+          "Home of Egypt's rulers for nearly 700 years",
+          "The Alabaster Mosque of Muhammad Ali, built between 1830 and 1848",
+          "On a clear day you can see the Pyramids of Giza from the terrace",
+        ],
+      },
+      {
+        name: "Khan El Khalili",
+        Icon: FaStore,
+        image: "/images/places/khan-el-khalili.jpg",
+        text: "Walk through Cairo's oldest bazaar, full of spices, souvenirs, lanterns and traditional cafes.",
+        king: "Founded under Sultan Barquq",
+        era: "1382 AD",
+        history:
+          "Khan El Khalili was built in 1382 as a caravanserai, a resting place for merchants traveling between Africa, Asia and Europe. More than 600 years later it is still a working bazaar, where the same narrow alleys sell spices, gold, lanterns and perfumes.",
+        highlights: [
+          "Over 600 years old and still a real working market",
+          "El Fishawy Cafe has served tea here since 1773, and never closes",
+          "Nobel Prize writer Naguib Mahfouz set his famous Cairo novels in these alleys",
+        ],
+      },
     ],
   },
   {
@@ -47,11 +131,53 @@ export const tours = [
     badge: "Day Tour",
     image: "/images/people/alex.jpg",
     price: 99,
-    desc: "Qaitbay Citadel, Bibliotheca Alexandrina, and Catacombs of Kom El Shoqafa.",
+    desc: "Qaitbay Citadel, Catacombs of Kom El Shoqafa, and Bibliotheca Alexandrina.",
     places: [
-      { name: "Bibliotheca", Icon: FaBook },
-      { name: "Kom El Shoqafa", Icon: FaLandmark },
-      { name: "Qaitbay Citadel", Icon: FaLandmark },
+      {
+        name: "Qaitbay Citadel",
+        Icon: FaLandmark,
+        image: "/images/places/bibliotheca.jpg",
+        text: "Explore the seaside fortress built on the exact spot of the ancient Lighthouse of Alexandria.",
+        king: "Built by Sultan Qaitbay",
+        era: "1477 AD",
+        history:
+          "Sultan Qaitbay built this fortress in 1477 to defend Alexandria from the Ottomans, using stones from the fallen Lighthouse of Alexandria. That lighthouse, built around 280 BC, was one of the Seven Wonders of the Ancient World and stood for over 1,500 years before earthquakes brought it down.",
+        highlights: [
+          "Built on the exact site of the ancient Lighthouse of Alexandria",
+          "The lighthouse was one of the Seven Wonders of the Ancient World",
+          "Some of its red granite blocks can still be seen in the fortress walls",
+        ],
+      },
+      {
+        name: "Kom El Shoqafa",
+        Icon: FaLandmark,
+        image: "/images/places/kom-el-shoqafa.jpg",
+        text: "Go underground into Roman catacombs where Egyptian and Roman art meet in one place.",
+        king: "Roman era",
+        era: "2nd century AD",
+        history:
+          "These catacombs were carved into the rock around the 2nd century AD, when Alexandria was part of the Roman Empire. They are unique because Egyptian and Roman beliefs meet here: Roman statues wear Egyptian clothes, and Egyptian gods are carved in Roman style. They were rediscovered in 1900 when a donkey fell into the shaft.",
+        highlights: [
+          "The largest Roman burial site discovered in Egypt",
+          "A spiral staircase leads 35 meters down into the rock",
+          "Anubis, the Egyptian god of the dead, is carved wearing Roman armor",
+        ],
+      },
+      {
+        name: "Bibliotheca",
+        Icon: FaBook,
+        image: "/images/places/qaitbay.jpg",
+        text: "Visit the modern Library of Alexandria, built beside the site of the famous ancient library.",
+        king: "Founded by the Ptolemies",
+        era: "Ancient library c. 300 BC · New library opened 2002",
+        history:
+          "The ancient Library of Alexandria was the greatest library of the ancient world, holding hundreds of thousands of scrolls and attracting scholars like Euclid and Archimedes. The modern Bibliotheca was built near the same spot in 2002 to bring that spirit back, with a reading hall that can hold 8 million books.",
+        highlights: [
+          "The ancient library held an estimated 400,000 scrolls",
+          "Ships entering Alexandria once had to hand over their books to be copied",
+          "The new building's granite wall is carved with letters from 120 alphabets",
+        ],
+      },
     ],
   },
   {
@@ -63,9 +189,51 @@ export const tours = [
     price: 175,
     desc: "Black Desert, Crystal Mountain, 4x4 safari, White Desert sunset, Bedouin dinner and camping under the stars. 2 Days / 1 Night.",
     places: [
-      { name: "Black Desert", Icon: FaMountain },
-      { name: "Crystal Mountain", Icon: FaMountain },
-      { name: "White Desert", Icon: FaUmbrellaBeach },
+      {
+        name: "Black Desert",
+        Icon: FaMountain,
+        image: "/images/places/black-desert.jpg",
+        text: "Climb a black volcanic hill for a panoramic view over a desert covered in dark stones.",
+        king: "Ancient volcanic hills",
+        era: "Formed millions of years ago",
+        history:
+          "The Black Desert gets its color from black basalt stones scattered over golden sand, left behind by ancient volcanic eruptions. From the top of its hills the whole landscape looks like a sea of black and gold, especially at sunset.",
+        highlights: [
+          "Black volcanic basalt covering golden sand dunes",
+          "A short climb gives a full panoramic view of the desert",
+          "One of the best sunset spots on the way to the White Desert",
+        ],
+      },
+      {
+        name: "Crystal Mountain",
+        Icon: FaMountain,
+        image: "/images/places/crystal-mountain.jpg",
+        text: "See a natural arch covered in sparkling quartz crystals in the middle of the desert.",
+        king: "Quartz crystal formation",
+        era: "Ancient seabed",
+        history:
+          "Crystal Mountain is covered in quartz crystals that shine in the sun like pieces of glass. The crystals formed underground and were exposed when the road between Bahariya and Farafra was built. Please look and take photos, but do not take crystals, so the mountain stays beautiful for everyone.",
+        highlights: [
+          "A natural arch covered in quartz crystals",
+          "The crystals sparkle in the sunlight like diamonds",
+          "It sits right beside the road between Bahariya and Farafra",
+        ],
+      },
+      {
+        name: "White Desert",
+        Icon: FaUmbrellaBeach,
+        image: "/images/places/white-desert.jpg",
+        text: "Camp among white chalk formations shaped like mushrooms, chickens and camels under the stars.",
+        king: "Ancient seabed",
+        era: "Chalk formed about 80 million years ago",
+        history:
+          "About 80 million years ago this whole area was under the sea. The white chalk is made from the remains of tiny sea creatures, and wind and sand carved it into shapes that look like mushrooms, a chicken, a camel and a sphinx. It became a protected national park in 2002.",
+        highlights: [
+          "Famous rock shapes: the Mushroom, the Chicken and the Camel",
+          "Fossils of ancient sea shells can still be found in the chalk",
+          "Camping here means dinner by the fire and a sky full of stars",
+        ],
+      },
     ],
   },
   {
@@ -77,9 +245,51 @@ export const tours = [
     price: 165,
     desc: "Temple of the Oracle, Cleopatra's Spring, salt lakes, Great Sand Sea safari, and sunset at Fatnas Island. 3 Days / 2 Nights.",
     places: [
-      { name: "Oracle Temple", Icon: FaLandmark },
-      { name: "Cleopatra Spring", Icon: FaWater },
-      { name: "Salt Lakes", Icon: FaWater },
+      {
+        name: "Oracle Temple",
+        Icon: FaLandmark,
+        image: "/images/places/oracle-temple.jpg",
+        text: "Visit the temple where Alexander the Great came to hear the prophecy of the Oracle of Amun.",
+        king: "Temple of Amun",
+        era: "Built around 570 BC",
+        history:
+          "This temple was famous across the ancient world for its oracle of the god Amun. In 331 BC Alexander the Great crossed the desert to ask the oracle about his destiny, and was greeted as the son of Amun. Before him, the Persian king Cambyses sent a whole army to destroy the temple in 525 BC, and the army vanished in the desert and was never found.",
+        highlights: [
+          "Alexander the Great visited here in 331 BC",
+          "The lost army of Cambyses disappeared on its way to this temple",
+          "Built on a rock hill in the old village of Aghurmi",
+        ],
+      },
+      {
+        name: "Cleopatra Spring",
+        Icon: FaWater,
+        image: "/images/places/cleopatra-spring.jpg",
+        text: "Swim in the natural spring where Cleopatra herself is said to have bathed.",
+        king: "Spring of the Sun",
+        era: "Ancient natural spring",
+        history:
+          "This round stone pool is fed by a natural spring that never stops flowing. The ancient historian Herodotus wrote about a spring in Siwa that was cold at midday and warm at night, and locals believe this is it. Legend says Queen Cleopatra bathed here, which is how it got its name.",
+        highlights: [
+          "A natural spring pool carved in stone",
+          "Herodotus described Siwa's magical spring over 2,400 years ago",
+          "Perfect for a swim after the desert safari",
+        ],
+      },
+      {
+        name: "Salt Lakes",
+        Icon: FaWater,
+        image: "/images/places/salt-lakes.jpg",
+        text: "Float effortlessly in turquoise salt lakes surrounded by white salt mountains.",
+        king: "Siwa salt mines",
+        era: "Natural salt lakes",
+        history:
+          "Siwa sits below sea level, and its salt lakes are among the saltiest water on Earth, even saltier than the Dead Sea. The water is so dense that your body floats on the surface without any effort. The white salt around the lakes is mined and exported, and Siwa salt is famous in kitchens around the world.",
+        highlights: [
+          "Saltier than the Dead Sea, you float without swimming",
+          "Turquoise water surrounded by white salt crystals",
+          "Siwa salt is exported to kitchens around the world",
+        ],
+      },
     ],
   },
   {
@@ -91,9 +301,51 @@ export const tours = [
     price: 415,
     desc: "Valley of the Kings, Karnak and Luxor Temples, Philae Temple, High Dam, and felucca ride on the Nile. 3 Days / 2 Nights.",
     places: [
-      { name: "Valley of Kings", Icon: FaLandmark },
-      { name: "Karnak", Icon: FaLandmark },
-      { name: "Philae", Icon: FaLandmark },
+      {
+        name: "Valley of Kings",
+        Icon: FaLandmark,
+        image: "/images/places/valley-of-kings.jpg",
+        text: "Enter the colorful tombs of the pharaohs, including the famous tomb of Tutankhamun.",
+        king: "Kings of the New Kingdom",
+        era: "1550 to 1070 BC",
+        history:
+          "For almost 500 years, the pharaohs of the New Kingdom hid their tombs in this valley instead of building pyramids, hoping to keep their treasures safe from robbers. More than 60 tombs have been found here, and in 1922 Howard Carter discovered the tomb of Tutankhamun, the only royal tomb found almost completely intact.",
+        highlights: [
+          "More than 60 royal tombs carved into the rock",
+          "Tutankhamun's tomb was discovered here in 1922 with its treasures inside",
+          "The wall paintings inside still keep their original colors after 3,000 years",
+        ],
+      },
+      {
+        name: "Karnak",
+        Icon: FaLandmark,
+        image: "/images/places/karnak.jpg",
+        text: "Walk between the giant columns of the largest temple complex ever built in ancient Egypt.",
+        king: "Temple of Amun",
+        era: "Built over 2,000 years",
+        history:
+          "Karnak is not one temple but a whole city of temples, built and expanded by around 30 pharaohs over 2,000 years. Its Great Hypostyle Hall holds 134 giant columns, some 21 meters tall, and the whole complex is so large that several cathedrals could fit inside it.",
+        highlights: [
+          "The largest religious complex ever built in the ancient world",
+          "134 giant columns in the Great Hypostyle Hall",
+          "Connected to Luxor Temple by an avenue of sphinxes almost 3 km long",
+        ],
+      },
+      {
+        name: "Philae",
+        Icon: FaLandmark,
+        image: "/images/places/philae.jpg",
+        text: "Take a boat to the beautiful island temple of the goddess Isis in Aswan.",
+        king: "Temple of Isis",
+        era: "Built around 380 BC",
+        history:
+          "Philae was the last place in Egypt where the ancient religion was practiced, and its temple of Isis stayed open centuries after the other temples closed. When the Aswan Dam threatened to drown it, UNESCO moved the whole temple stone by stone to this island in the 1970s, saving it exactly as it was.",
+        highlights: [
+          "The last ancient Egyptian temple still in use, until about 550 AD",
+          "Moved stone by stone by UNESCO to save it from the Nile waters",
+          "Reached only by boat, on an island in the middle of the Nile",
+        ],
+      },
     ],
   },
   {
@@ -105,9 +357,51 @@ export const tours = [
     price: 55,
     desc: "2-hour Nile cruise with dinner, live music and Tanoura show. Enjoy Cairo lights from the river.",
     places: [
-      { name: "Nile Cruise", Icon: FaWater },
-      { name: "Dinner", Icon: FaUtensils },
-      { name: "Tanoura Show", Icon: FaMusic },
+      {
+        name: "Nile Cruise",
+        Icon: FaWater,
+        image: "/images/places/nile-cruise2.jpg",
+        text: "Sail on the Nile for two hours and enjoy Cairo's lights from the water.",
+        king: "The River Nile",
+        era: "6,650 km long",
+        history:
+          "The Nile is one of the longest rivers in the world, flowing about 6,650 km through Africa before reaching Egypt. The ancient historian Herodotus called Egypt the gift of the Nile, because without its water and fertile mud, no civilization could have grown in the desert.",
+        highlights: [
+          "One of the longest rivers in the world",
+          "Egyptians have sailed it for more than 5,000 years",
+          "Cairo was built on its banks over 1,000 years ago",
+        ],
+      },
+      {
+        name: "Dinner",
+        Icon: FaUtensils,
+        image: "/images/places/nile-dinner.jpg",
+        text: "Enjoy an open buffet dinner with Egyptian and international dishes on board.",
+        king: "Egyptian cuisine",
+        era: "Recipes thousands of years old",
+        history:
+          "Egyptian food carries flavors from thousands of years of history. Dishes like molokhia were eaten in the time of the pharaohs, and bread, beans and grilled meats have been at the heart of the Egyptian table ever since. On board you taste this tradition with a modern international buffet beside it.",
+        highlights: [
+          "Molokhia is a dish from the time of the pharaohs",
+          "Fresh baladi bread baked the traditional way",
+          "Egyptian desserts like om ali and basbousa to finish",
+        ],
+      },
+      {
+        name: "Tanoura Show",
+        Icon: FaMusic,
+        image: "/images/places/tanoura.jpg",
+        text: "Watch the colorful spinning Tanoura dancers and live belly dance show.",
+        king: "Sufi whirling dance",
+        era: "13th century",
+        history:
+          "The Tanoura comes from the Sufi whirling tradition that began in the 13th century, where dancers spin to reach a state of spiritual harmony. In Egypt it became a colorful folk art: the dancer spins for up to 30 minutes while opening layer after layer of bright skirts, each color carrying a meaning.",
+        highlights: [
+          "Dancers spin continuously for up to 30 minutes",
+          "Each colored skirt layer has a symbolic meaning",
+          "Listed by UNESCO as Egyptian cultural heritage",
+        ],
+      },
     ],
   },
   {
@@ -119,9 +413,51 @@ export const tours = [
     price: 175,
     desc: "Wadi El Rayan Waterfalls, Wadi El Hitan, Magic Lake, and sandboarding. Full day 4x4 adventure from Cairo.",
     places: [
-      { name: "Wadi Rayan", Icon: FaWater },
-      { name: "Wadi Hitan", Icon: FaMountain },
-      { name: "Magic Lake", Icon: FaWater },
+      {
+        name: "Wadi Rayan",
+        Icon: FaWater,
+        image: "/images/places/wadi-rayan.jpg",
+        text: "See Egypt's only waterfalls in the middle of the desert at Wadi El Rayan.",
+        king: "Wadi El Rayan Protected Area",
+        era: "Declared protected in 1989",
+        history:
+          "These waterfalls are the only ones in Egypt, created where water flows between the upper and lower lakes of Wadi El Rayan. The area around them is a protected nature reserve, home to rare animals like the slender-horned gazelle and the fennec fox, in a landscape where lakes meet golden dunes.",
+        highlights: [
+          "The only waterfalls in Egypt",
+          "A protected reserve for rare desert animals",
+          "Lakes and sand dunes side by side in one view",
+        ],
+      },
+      {
+        name: "Wadi Hitan",
+        Icon: FaMountain,
+        image: "/images/places/wadi-hitan.jpg",
+        text: "Walk in the Valley of the Whales and see 40 million year old whale fossils in the sand.",
+        king: "Valley of the Whales",
+        era: "Fossils about 40 million years old",
+        history:
+          "About 40 million years ago this desert was the bottom of an ancient sea. The whale fossils found here still had small hind legs, proving that whales once walked on land before returning to the water. Because of this, Wadi El Hitan is a UNESCO World Heritage Site and one of the most important fossil sites on Earth.",
+        highlights: [
+          "Whale fossils with legs, showing how whales evolved",
+          "A UNESCO World Heritage Site since 2005",
+          "Hundreds of fossils lying in the open desert",
+        ],
+      },
+      {
+        name: "Magic Lake",
+        Icon: FaWater,
+        image: "/images/places/magic-lake.jpg",
+        text: "Swim and sandboard at the Magic Lake, which changes color during the day.",
+        king: "Magic Lake",
+        era: "Natural desert lake",
+        history:
+          "The Magic Lake got its name because its color changes with the sunlight, from turquoise in the morning to deep blue and green by afternoon. It sits between high sand dunes, which makes it one of the best places in Egypt for sandboarding straight down into the water's edge.",
+        highlights: [
+          "The water changes color during the day",
+          "High dunes around it, perfect for sandboarding",
+          "A rare lake in the middle of the desert",
+        ],
+      },
     ],
   },
   {
@@ -133,9 +469,51 @@ export const tours = [
     price: 50,
     desc: "Great Pyramids, Sphinx, camel ride, and the Grand Egyptian Museum. Full day with private guide.",
     places: [
-      { name: "Pyramids", Icon: FaLandmark },
-      { name: "Sphinx", Icon: FaCamera },
-      { name: "Grand Museum", Icon: FaUniversity },
+      {
+        name: "Pyramids",
+        Icon: FaLandmark,
+        image: "/images/places/pyramids2.jpg",
+        text: "Stand in front of the Great Pyramid of Khufu, the last wonder of the ancient world still standing.",
+        king: "Khufu, Khafre and Menkaure",
+        era: "Built around 2580 to 2510 BC",
+        history:
+          "The three pyramids of Giza were built as royal tombs for kings Khufu, Khafre and Menkaure more than 4,500 years ago. The Great Pyramid of Khufu was the tallest building on Earth for over 3,800 years, made of about 2.3 million stone blocks, some weighing as much as an elephant.",
+        highlights: [
+          "The only Wonder of the Ancient World still standing",
+          "About 2.3 million stone blocks in the Great Pyramid",
+          "It was the tallest building on Earth for over 3,800 years",
+        ],
+      },
+      {
+        name: "Sphinx",
+        Icon: FaCamera,
+        image: "/images/places/sphinx.jpg",
+        text: "Meet the Great Sphinx, the mysterious lion with a human head guarding the pyramids.",
+        king: "Believed to be King Khafre",
+        era: "Built around 2550 BC",
+        history:
+          "The Great Sphinx was carved from a single ridge of limestone more than 4,500 years ago, with the body of a lion and the head of a king, believed to be Khafre. It spent centuries buried in sand up to its neck, and nobody knows for certain who broke its nose, though drawings show it was already missing before Napoleon arrived.",
+        highlights: [
+          "Carved from one single piece of limestone",
+          "73 meters long and 20 meters high",
+          "It was buried in sand up to its neck for centuries",
+        ],
+      },
+      {
+        name: "Grand Museum",
+        Icon: FaUniversity,
+        image: "/images/places/grand-museum.jpg",
+        text: "Visit the Grand Egyptian Museum and see the complete treasures of Tutankhamun.",
+        king: "Grand Egyptian Museum",
+        era: "Opened in 2025",
+        history:
+          "The Grand Egyptian Museum is the largest museum in the world dedicated to one civilization, built just beside the pyramids. For the first time, the complete treasure of Tutankhamun, more than 5,000 pieces, is displayed together in one place, along with the giant 11-meter statue of Ramses II that greets you at the entrance.",
+        highlights: [
+          "The complete Tutankhamun treasure shown together for the first time",
+          "The largest museum in the world for a single civilization",
+          "A grand staircase lined with statues of kings and gods",
+        ],
+      },
     ],
   },
   {
@@ -147,9 +525,51 @@ export const tours = [
     price: 280,
     desc: "Blue Hole snorkeling, Blue Lagoon, 3 Pools, St. Catherine, and Ras Mohammed National Park. 4 Days / 3 Nights.",
     places: [
-      { name: "Blue Hole", Icon: FaWater },
-      { name: "Blue Lagoon", Icon: FaWater },
-      { name: "Ras Mohammed", Icon: FaUmbrellaBeach },
+      {
+        name: "Blue Hole",
+        Icon: FaWater,
+        image: "/images/places/blue-hole.jpg",
+        text: "Snorkel in Dahab's famous Blue Hole, one of the best diving spots in the Red Sea.",
+        king: "Dahab, South Sinai",
+        era: "Natural coral sinkhole",
+        history:
+          "The Blue Hole is a natural hole in the coral reef, about 100 meters wide and over 100 meters deep, dropping straight from the shore into deep blue water. Its coral walls are full of colorful fish, and it became one of the most famous diving and snorkeling spots in the world.",
+        highlights: [
+          "A coral hole over 100 meters deep, right from the shore",
+          "Colorful coral walls full of reef fish",
+          "One of the most famous dive sites in the Red Sea",
+        ],
+      },
+      {
+        name: "Blue Lagoon",
+        Icon: FaWater,
+        image: "/images/places/blue-lagoon.jpg",
+        text: "Relax and swim in the calm turquoise water of the Blue Lagoon.",
+        king: "Abu Galum Protected Area",
+        era: "Bedouin lagoon",
+        history:
+          "The Blue Lagoon is a calm, shallow bay inside the Abu Galum protected area, reached by boat or camel along the coast from Dahab. Local Bedouin families live here in simple beach huts, and the water is so clear and shallow that it is perfect for swimming and learning kitesurfing.",
+        highlights: [
+          "Shallow turquoise water, perfect for swimming",
+          "Reached by boat or camel along the coast",
+          "A quiet Bedouin beach away from the crowds",
+        ],
+      },
+      {
+        name: "Ras Mohammed",
+        Icon: FaUmbrellaBeach,
+        image: "/images/places/ras-mohammed.jpg",
+        text: "Explore Ras Mohammed National Park, with coral reefs and colorful fish everywhere.",
+        king: "Egypt's first national park",
+        era: "Protected since 1983",
+        history:
+          "Ras Mohammed was declared Egypt's first national park in 1983, where the Gulf of Suez and the Gulf of Aqaba meet at the tip of Sinai. Its coral reefs are among the richest in the world, with over 1,000 species of fish, and the park also holds a mangrove forest and a salt lake in the middle of the desert.",
+        highlights: [
+          "Egypt's first national park, protected since 1983",
+          "Over 1,000 species of fish in its coral reefs",
+          "A mangrove forest and a magic salt lake in the desert",
+        ],
+      },
     ],
   },
   {
@@ -161,9 +581,51 @@ export const tours = [
     price: 200,
     desc: "Giftun Island, snorkeling and diving in coral reefs, Orange Bay, and desert quad safari. 3 Days / 2 Nights.",
     places: [
-      { name: "Giftun Island", Icon: FaUmbrellaBeach },
-      { name: "Orange Bay", Icon: FaWater },
-      { name: "Coral Reefs", Icon: FaWater },
+      {
+        name: "Giftun Island",
+        Icon: FaUmbrellaBeach,
+        image: "/images/people/hurghada.jpg",
+        text: "Spend the day on Giftun Island with white sand and crystal clear water.",
+        king: "Giftun Island National Park",
+        era: "Protected since 1995",
+        history:
+          "Giftun is a protected island in the Red Sea, declared a national park in 1995 to save its coral reefs and rare birds. Nobody lives on the island, so its white sand and clear water stayed natural, and sea turtles and dolphins are often seen in the waters around it.",
+        highlights: [
+          "A protected national park island, with no hotels on it",
+          "Home to rare birds and nesting sea turtles",
+          "Some of the clearest water on the Hurghada coast",
+        ],
+      },
+      {
+        name: "Orange Bay",
+        Icon: FaWater,
+        image: "/images/places/orang-bay.jpg",
+        text: "Relax at Orange Bay, Hurghada's most famous beach with swings in the sea.",
+        king: "Giftun Island",
+        era: "Natural sand bay",
+        history:
+          "Orange Bay is a natural bay on Giftun Island where the sea is shallow and turquoise for a long way from the shore, so you can walk far into the water and still stand. Its soft white sand and calm water made it the most famous beach trip from Hurghada.",
+        highlights: [
+          "Shallow turquoise water you can walk far into",
+          "Famous swings and hammocks standing in the sea",
+          "Soft white sand on a protected island",
+        ],
+      },
+      {
+        name: "Coral Reefs",
+        Icon: FaWater,
+        image: "/images/places/coral-reefs.jpg",
+        text: "Snorkel and dive among colorful coral reefs and tropical fish.",
+        king: "Red Sea coral reefs",
+        era: "Growing for thousands of years",
+        history:
+          "The Red Sea holds some of the richest coral reefs on Earth, with around 300 species of coral and over 1,200 species of fish, many found nowhere else in the world. The reefs around Hurghada grow in warm, clear water, which is why the colors stay so bright all year.",
+        highlights: [
+          "Around 300 species of coral in the Red Sea",
+          "Over 1,200 species of fish, many found only here",
+          "Warm clear water all year round",
+        ],
+      },
     ],
   },
   {
@@ -175,9 +637,171 @@ export const tours = [
     price: 499,
     desc: "4 Days / 3 Nights Nile cruise from Luxor to Aswan. Karnak, Valley of the Kings, Edfu, Kom Ombo, and Philae Temple. Full board.",
     places: [
-      { name: "Karnak", Icon: FaLandmark },
-      { name: "Edfu", Icon: FaLandmark },
-      { name: "Kom Ombo", Icon: FaLandmark },
+      {
+        name: "Karnak",
+        Icon: FaLandmark,
+        image: "/images/places/karnak.jpg",
+        text: "Start your cruise with the giant columns and obelisks of Karnak Temple in Luxor.",
+        king: "Temple of Amun",
+        era: "Built over 2,000 years",
+        history:
+          "Karnak is not one temple but a whole city of temples, built and expanded by around 30 pharaohs over 2,000 years. Its Great Hypostyle Hall holds 134 giant columns, some 21 meters tall, and Queen Hatshepsut raised two huge obelisks here, one of which still stands today.",
+        highlights: [
+          "The largest religious complex ever built in the ancient world",
+          "134 giant columns in the Great Hypostyle Hall",
+          "Connected to Luxor Temple by an avenue of sphinxes almost 3 km long",
+        ],
+      },
+      {
+        name: "Edfu",
+        Icon: FaLandmark,
+        image: "/images/places/edfu.jpg",
+        text: "Visit Edfu Temple, the best preserved temple in Egypt, dedicated to the falcon god Horus.",
+        king: "Temple of Horus",
+        era: "Built 237 to 57 BC",
+        history:
+          "Edfu Temple was built in the Ptolemaic era for Horus, the falcon god, and took 180 years to complete. It survived so well because it was buried under desert sand and village houses for centuries, until it was dug out in the 1860s with its roof, walls and carvings almost complete.",
+        highlights: [
+          "The best preserved ancient temple in Egypt",
+          "A giant granite falcon of Horus guards the entrance",
+          "Its walls tell the story of Horus fighting the god Seth",
+        ],
+      },
+      {
+        name: "Kom Ombo",
+        Icon: FaLandmark,
+        image: "/images/places/kom-ombo.jpg",
+        text: "See the unique double temple of Kom Ombo, built for two gods at the same time.",
+        king: "Sobek and Horus the Elder",
+        era: "Built around 180 BC",
+        history:
+          "Kom Ombo is unique because it is really two temples in one, perfectly mirrored: one side for Sobek, the crocodile god of the Nile, and one for Horus the Elder, the falcon god. Ancient priests kept sacred crocodiles here, and their mummies are displayed in the small museum beside the temple.",
+        highlights: [
+          "One temple built for two gods, in perfect symmetry",
+          "Mummified sacred crocodiles in the museum next door",
+          "An ancient calendar and medical tools carved on its walls",
+        ],
+      },
+    ],
+  },
+  {
+    id: 13,
+    title: "Sunset Beach Buggy to Sahara City",
+    location: "Giza, Egypt",
+    badge: "From the Hotel",
+    image: "/images/people/beach-buggy.jpg",
+    price: 25,
+    duration: "1 hour",
+    keywords:
+      "beach buggy quad bike sahara city sunset desert adventure pyramids",
+    desc: "Drive a beach buggy from the hotel through the desert to Sahara City and watch the sunset over the pyramids.",
+    places: [
+      {
+        name: "Beach Buggy",
+        Icon: FaMountain,
+        image: "/images/people/beach-buggy.jpg",
+        text: "Drive your own beach buggy through the desert, starting right from the hotel.",
+      },
+      {
+        name: "Sahara City",
+        Icon: FaCamera,
+        image: "/images/places/sahara-city.jpg",
+        text: "Stop at Sahara City viewpoint for the best panoramic view of all the pyramids together.",
+      },
+      {
+        name: "Sunset",
+        Icon: FaCamera,
+        image: "/images/places/sahara-sunset.jpg",
+        text: "Watch the sun go down behind the pyramids and take unforgettable desert photos.",
+      },
+    ],
+  },
+  {
+    id: 14,
+    title: "Sunset Horse Ride to Sahara City",
+    location: "Giza, Egypt",
+    badge: "Sunset",
+    image: "/images/places/sunset2.jpg",
+    price: 30,
+    duration: "1 hour",
+    keywords: "horse ride riding sahara city sunset desert pyramids",
+    desc: "Ride a horse from the hotel to Sahara City at sunset, with panoramic views of the pyramids and desert photos.",
+    places: [
+      {
+        name: "Horse Ride",
+        Icon: FaMountain,
+        image: "/images/places/horse-ride.jpg",
+        text: "Ride a calm, well-trained horse through the desert with a local guide beside you.",
+      },
+      {
+        name: "Sahara City",
+        Icon: FaCamera,
+        image: "/images/places/sahara-city2.jpg",
+        text: "Reach Sahara City viewpoint and see all the pyramids lined up in one view.",
+      },
+      {
+        name: "Sunset",
+        Icon: FaCamera,
+        image: "/images/places/sunset2.jpg",
+        text: "Enjoy the sunset over the pyramids, the most romantic moment of the day in Giza.",
+      },
+    ],
+  },
+  {
+    id: 15,
+    title: "Sunset Camel Ride to Sahara City",
+    location: "Giza, Egypt",
+    badge: "Sunset",
+    image: "/images/people/camel-sunset.jpg",
+    price: 20,
+    duration: "1 hour",
+    keywords: "camel ride sahara city sunset desert pyramids",
+    desc: "Ride a camel from the hotel through the desert to Sahara City and enjoy the sunset over the pyramids.",
+    places: [
+      {
+        name: "Camel Ride",
+        Icon: FaMountain,
+        image: "/images/places/camel3.jpg",
+        text: "Ride a camel the traditional way, just like travelers have crossed this desert for centuries.",
+      },
+      {
+        name: "Sahara City",
+        Icon: FaCamera,
+        image: "/images/places/camel2.jpg",
+        text: "Stop at Sahara City viewpoint for photos with the pyramids behind you.",
+      },
+      {
+        name: "Sunset",
+        Icon: FaCamera,
+        image: "/images/places/camel.jpg",
+        text: "Watch the sky turn gold and pink over the pyramids as the sun sets.",
+      },
+    ],
+  },
+  {
+    id: 16,
+    title: "Bedouin tea in the Desert at Sahara City",
+    location: "Giza, Egypt",
+    badge: "Evening",
+    image: "/images/people/bedouin-dinner.jpg",
+    price: 35,
+    duration: "2 hours",
+    keywords: "bedouin dinner desert sahara city night bbq tea stars pyramids",
+    desc: "Enjoy a Bedouin dinner in the desert at Sahara City, with grilled food, Bedouin tea, music and stars over the pyramids.",
+    places: [
+      {
+        name: "Bedouin Tea",
+        Icon: FaUtensils,
+        image: "/images/places/bedouin-tea.jpg",
+        text: "Start the night with traditional Bedouin tea around the fire, just like desert travelers have done for centuries.",
+      },
+
+      {
+        name: "Music & Stars",
+        Icon: FaMusic,
+        image: "/images/places/desert-night.jpg",
+        text: "Relax with Bedouin music under the stars, far from the city lights and noise.",
+      },
     ],
   },
 ];

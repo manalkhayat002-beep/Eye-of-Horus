@@ -8,7 +8,7 @@ export default function Footer() {
               𓂀
             </span>
             <div className="font-display font-bold text-xl leading-none">
-              Eye of Horus <span className="text-gold">Tours</span>
+              Eyad Pyramids <span className="text-gold">Tours</span>
             </div>
           </div>
           <p className="text-sm text-white/70 mt-3">
@@ -35,7 +35,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="text-center text-xs text-white/50 mt-8 border-t border-white/10 pt-4">
-        © 2026 Eye of Horus Tours. All rights reserved.
+        © 2026 Eyad Pyramids Tours. All rights reserved.
       </div>
     </footer>
   );

@@ -13,6 +13,8 @@ export default function TourCard({ tour, onBook }) {
         <img
           src={tour.image}
           alt={tour.title}
+          loading="lazy"
+          decoding="async"
           className="w-full h-[220px] object-cover group-hover:scale-105 transition duration-500"
         />
         {tour.badge && (
@@ -49,7 +51,7 @@ export default function TourCard({ tour, onBook }) {
           {tour.desc}
         </p>
 
-        <p className="text-emerald-brand text-[13px] font-bold mt-3">
+        <p className="text-emerald-brand text-[13px] font-bold mt-3 mb-4">
           {tour.places?.some((place) => place.history)
             ? "View History & Places →"
             : "View Places →"}

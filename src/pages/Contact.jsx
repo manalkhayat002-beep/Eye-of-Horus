@@ -63,7 +63,6 @@ export default function Contact() {
 
   return (
     <main className="bg-sand/30">
-      {/* Hero */}
       <section className="bg-emerald-brand px-6 py-20 text-center text-white">
         <h1 className="text-4xl font-bold md:text-5xl">Contact Us</h1>
         <p className="mx-auto mt-4 max-w-2xl text-white/80">
@@ -72,7 +71,6 @@ export default function Contact() {
         </p>
       </section>
 
-      {/* Info Cards */}
       <section className="mx-auto grid max-w-6xl gap-5 px-6 py-12 sm:grid-cols-2 lg:grid-cols-5">
         {info.map(({ icon: Icon, title, value, link }) => {
           const card = (
@@ -106,7 +104,6 @@ export default function Contact() {
         })}
       </section>
 
-      {/* Form + Map */}
       <section className="mx-auto grid max-w-6xl gap-8 px-6 pb-20 lg:grid-cols-2">
         <form
           onSubmit={handleSubmit}
@@ -161,9 +158,8 @@ export default function Contact() {
         <div className="min-h-[450px] overflow-hidden rounded-3xl bg-white shadow-sm">
           <iframe
             title="Our Location"
-            src="https://www.google.com/maps?q=Eyad+Pyramids+View,Giza,Egypt&output=embed"
+            src="https://maps.google.com/maps?q=Eyad%20Pyramids%20View%20Giza%20Egypt&t=&z=15&ie=UTF8&iwloc=&output=embed"
             className="h-full min-h-[450px] w-full border-0"
-            loading="lazy"
             allowFullScreen
             referrerPolicy="no-referrer-when-downgrade"
           />

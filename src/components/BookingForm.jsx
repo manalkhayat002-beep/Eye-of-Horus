@@ -2,7 +2,7 @@ import { Formik, Form, Field, ErrorMessage } from "formik";
 import * as Yup from "yup";
 import { tours } from "../data/tours";
 
-const MY_WHATSAPP = "+201027120027";
+const MY_WHATSAPP = "201027120027";
 
 const packageNames = {
   "transfer-only": "Private Transfer Only (Car & Driver)",
@@ -10,11 +10,10 @@ const packageNames = {
   "all-inclusive": "All-Inclusive Tour (Car, Driver, Guide & Entrance Tickets)",
 };
 
-
 const packageExtras = {
   "transfer-only": 0,
-  "guided-tour":70,
-  "all-inclusive": 120, 
+  "guided-tour": 70,
+  "all-inclusive": 120,
 };
 
 function calculatePrice(tourTitle, pkg, guests) {
@@ -50,7 +49,7 @@ const schema = Yup.object({
   language: Yup.string().required("Choose language"),
   guests: Yup.number()
     .min(1, "At least 1 guest")
-    .max(20, "Maximum 20 guests")
+    .max(3, "Maximum 3 guests")
     .required("Required"),
   date: Yup.date()
     .min(today, "Date cannot be in the past")
@@ -207,13 +206,11 @@ export default function BookingForm() {
                 </div>
                 <div className="md:col-span-2">
                   <label className={labelClass}>Guests</label>
-                  <Field
-                    name="guests"
-                    type="number"
-                    min="1"
-                    max="20"
-                    className={inputClass}
-                  />
+                  <Field as="select" name="guests" className={inputClass}>
+                    <option value={1}>1 Guest</option>
+                    <option value={2}>2 Guests</option>
+                    <option value={3}>3 Guests (max per car)</option>
+                  </Field>
                   <ErrorMessage
                     name="guests"
                     component="div"

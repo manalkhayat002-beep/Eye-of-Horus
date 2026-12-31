@@ -6,6 +6,7 @@ import {
   Routes,
   Route,
   useSearchParams,
+  useLocation,
 } from "react-router-dom";
 import Layout from "./components/Layout";
 import TourCard from "./components/TourCard";
@@ -15,6 +16,26 @@ import Booking from "./pages/Booking";
 import TourDetails from "./pages/TourDetails";
 import { FaWhatsapp } from "react-icons/fa";
 import Contact from "./pages/Contact";
+import BookingPolicy from "./pages/BookingPolicy";
+import PrivacyPolicy from "./pages/PrivacyPolicy";
+import Reviews from "./components/Reviews";
+import FAQ from "./components/FAQ";
+import WhyUs from "./components/WhyUs";
+
+function ScrollToHash() {
+  const { pathname, hash } = useLocation();
+
+  useEffect(() => {
+    if (hash) {
+      const el = document.querySelector(hash);
+      if (el) el.scrollIntoView({ behavior: "smooth" });
+    } else {
+      window.scrollTo(0, 0);
+    }
+  }, [pathname, hash]);
+
+  return null;
+}
 
 function HomePage() {
   const [selected, setSelected] = useState(null);
@@ -91,6 +112,9 @@ Total: $${selected.price * guests}`;
           </p>
         )}
       </main>
+      <WhyUs />
+      <Reviews />
+      <FAQ />
       {selected && (
         <div
           className="fixed inset-0 bg-black/60 flex items-end md:items-center justify-center z-50 p-4"
@@ -200,6 +224,7 @@ Total: $${selected.price * guests}`;
 export default function App() {
   return (
     <BrowserRouter>
+      <ScrollToHash />
       <Routes>
         <Route element={<Layout />}>
           <Route path="/" element={<HomePage />} />
@@ -207,6 +232,8 @@ export default function App() {
           <Route path="/booking" element={<Booking />} />
           <Route path="/tour/:id" element={<TourDetails />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/booking-policy" element={<BookingPolicy />} />
+          <Route path="/privacy-policy" element={<PrivacyPolicy />} />
         </Route>
       </Routes>
       <a

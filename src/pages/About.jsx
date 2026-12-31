@@ -1,8 +1,7 @@
 import { Link } from "react-router-dom";
-import { FaHeart, FaMugHot, FaPlaneDeparture } from "react-icons/fa";
-
 const HERO_IMAGE = "/images/places/camel.jpg";
 const STORY_IMAGE = "/images/places/sphinx-view.jpg";
+import WhyUs from "../components/WhyUs";
 
 function AboutHero() {
   return (
@@ -53,49 +52,6 @@ function OurStory() {
         alt="View of the Pyramids"
         className="rounded-3xl w-full h-full object-cover shadow-lg"
       />
-    </section>
-  );
-}
-
-function WhyUs() {
-  const items = [
-    {
-      icon: FaHeart,
-      title: "You're family here",
-      text: "From the first message to the last goodbye, we treat you like one of us, not a booking number.",
-    },
-    {
-      icon: FaMugHot,
-      title: "Feel Egyptian, not like a tourist",
-      text: "Local food, local stories, local people. You'll see Egypt from the inside.",
-    },
-    {
-      icon: FaPlaneDeparture,
-      title: "You'll want to come back",
-      text: "Every guest leaves with a list of places for next time, and we'll be here waiting.",
-    },
-  ];
-  return (
-    <section className="bg-white py-16 md:py-24 px-6">
-      <div className="max-w-6xl mx-auto">
-        <h2 className="text-3xl md:text-4xl font-bold text-emerald-brand mb-12 text-center">
-          Why travelers choose us
-        </h2>
-        <div className="grid md:grid-cols-3 gap-8">
-          {items.map((item) => {
-            const Icon = item.icon;
-            return (
-              <div key={item.title} className="bg-cream rounded-3xl p-8">
-                <div className="w-14 h-14 rounded-full bg-emerald-brand/10 text-emerald-brand flex items-center justify-center text-2xl mb-5">
-                  <Icon />
-                </div>
-                <h3 className="font-bold text-xl mb-3">{item.title}</h3>
-                <p className="text-gray-600 leading-relaxed">{item.text}</p>
-              </div>
-            );
-          })}
-        </div>
-      </div>
     </section>
   );
 }
